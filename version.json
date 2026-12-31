@@ -1,0 +1,9 @@
+{
+  "versionCode": 8,
+  "versionName": "4.1.0",
+  "changelog": "• إضافة نظام التحديث الداخلي التلقائي والآمن في الإعدادات.\n• إضافة ألعاب محلية تعمل دون اتصال بالإنترنت (احزر الرقم، حجرة ورقة مقص، حزورات).\n• فحص سلامة التحديث ومطابقة شهادة التوقيع وبصمة SHA-256.\n• استقرار عام وتحسينات في الأداء والمظهر.",
+  "apkUrl": "https://github.com/saifgafr70-ux/lamar-updates/releases/download/v4.1.0/LamarAssistant-debug.apk",
+  "sha256": "2e155c6ea6b55249afb59734bf50f45a16c23ce993dd102fc2906941f7f79d69",
+  "minSupportedVersionCode": 7,
+  "releaseDate": "2026-12-31"
+}
