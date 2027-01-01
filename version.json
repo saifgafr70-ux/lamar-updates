@@ -1,9 +1,9 @@
 {
   "versionCode": 14,
   "versionName": "6.0.0",
-  "changelog": "• feat: send SMS directly after permission grant",
+  "changelog": "• fix: handle unavailable offline speech language",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "54c86cf01576187236a409faf0946dc742c27c2d15f94e7656f89b74637f62e0",
+  "sha256": "6bd900735e1559da8cab8dfa9e9994d64592d96edc07b250b40713ef4e0d2da1",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
