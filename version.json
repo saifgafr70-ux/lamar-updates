@@ -1,9 +1,9 @@
 {
-  "versionCode": 9,
-  "versionName": "4.1.1",
-  "changelog": "• تشديد أمان التحديث الداخلي (فحص SHA-256 إلزامي، ومطابقة versionCode الفعلي، وقصر التحميل على القناة الرسمية).\n• تحسينات في استقرار فحص التحديثات وتنظيف الملفات المؤقتة.",
+  "versionCode": 10,
+  "versionName": "4.2.0",
+  "changelog": "• ci: retry Lamar 4.2.0 release publication",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "7b88793c2823ca95311efcce16f82596731aac5b923f272908f583694356dc90",
+  "sha256": "59568aed38f0a9c19432338e285f5115f2ba132f62d16e55b7810b2d5630365e",
   "minSupportedVersionCode": 7,
-  "releaseDate": "2026-12-31"
+  "releaseDate": "2027-01-01"
 }
