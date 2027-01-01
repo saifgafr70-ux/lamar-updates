@@ -1,9 +1,9 @@
 {
   "versionCode": 14,
   "versionName": "6.0.0",
-  "changelog": "• permissions: add direct SMS capability",
+  "changelog": "• feat: send SMS directly after permission grant",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "025168cc71fdc6323c5bb85cf18eeb83a44c07854fbadbb1934a4e82ad762016",
+  "sha256": "54c86cf01576187236a409faf0946dc742c27c2d15f94e7656f89b74637f62e0",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
