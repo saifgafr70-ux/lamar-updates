@@ -1,9 +1,9 @@
 {
   "versionCode": 14,
   "versionName": "6.0.0",
-  "changelog": "• refactor: enforce local-only device actions",
+  "changelog": "• permissions: add direct SMS capability",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "9564b9a81d344511564904d93d9543ecb0b1dfb870609fdc7808653a97f6844c",
+  "sha256": "025168cc71fdc6323c5bb85cf18eeb83a44c07854fbadbb1934a4e82ad762016",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
