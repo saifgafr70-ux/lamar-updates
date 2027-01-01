@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "6.0.0",
-  "changelog": "• fix: safely return to local mode from Gemini Q&A",
+  "versionCode": 15,
+  "versionName": "6.0.1",
+  "changelog": "• release: prepare Lamar 6.0.1 build 15",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "cb59ba4d38f9869521179ccbce5fa01f4e9e37b5b3c94391f82a4283572e638f",
+  "sha256": "79c03d2bc4d2c142c0d1f72e71b24f90ff6ab79274c17b1644e3b1bfe60b4d6b",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
