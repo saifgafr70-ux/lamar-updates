@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "6.1.0",
-  "changelog": "• Fix sherpa OfflineRecognizer feature config builder call",
+  "versionCode": 18,
+  "versionName": "6.1.1",
+  "changelog": "• Fix Arabic download digest and wake-word callback",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "bbaf225931194ca2eb921cb1a8fe0d573eb5a0f1868b1f3dbb7acd0e5832455a",
+  "sha256": "8d24ba94485a1a29be91b72a472ef9aa723cdbce7639b5639ef09a3f8d47f7a7",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
