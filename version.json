@@ -1,9 +1,9 @@
 {
   "versionCode": 14,
   "versionName": "6.0.0",
-  "changelog": "• fix: keep Gemini isolated from local phone control",
+  "changelog": "• fix: guard local fallback and timeout Gemini Q&A",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "6b90503af43225442c8f3a568195d1b854a11a4c11131338271526b6e9f9441e",
+  "sha256": "84563598c0cbfe6bee0cc63187f7926edb6f03febb26bacc166ef9bb01c60052",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
