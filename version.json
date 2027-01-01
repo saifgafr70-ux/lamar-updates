@@ -1,9 +1,9 @@
 {
   "versionCode": 10,
   "versionName": "4.2.0",
-  "changelog": "• ci: retry Lamar 4.2.0 release publication",
+  "changelog": "• ci: rebuild current Lamar 4.2.0",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "59568aed38f0a9c19432338e285f5115f2ba132f62d16e55b7810b2d5630365e",
+  "sha256": "894443efdb4490a8f2b93660e297f96d8a17670e6b0636380ebc055fadc451f1",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
