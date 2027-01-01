@@ -3,7 +3,7 @@
   "versionName": "4.2.1",
   "changelog": "• feat: harden phone control runtime and release 4.2.2",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "425e9106a58d816290d00e3a575cb7fc31805ec1f12b17d7f2079fa6c1499953",
+  "sha256": "5f3b68f3e4e82bc643c67ec78201f4d0392477f2e341e809461d2500546f2bb7",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
