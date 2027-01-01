@@ -1,9 +1,9 @@
 {
   "versionCode": 14,
   "versionName": "6.0.0",
-  "changelog": "• fix: handle unavailable offline speech language",
+  "changelog": "• fix: safely return to local mode from Gemini Q&A",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "6bd900735e1559da8cab8dfa9e9994d64592d96edc07b250b40713ef4e0d2da1",
+  "sha256": "cb59ba4d38f9869521179ccbce5fa01f4e9e37b5b3c94391f82a4283572e638f",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
