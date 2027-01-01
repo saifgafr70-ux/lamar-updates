@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "6.0.1",
-  "changelog": "• release: prepare Lamar 6.0.1 build 15",
+  "versionCode": 16,
+  "versionName": "6.0.2",
+  "changelog": "• release: prepare Lamar 6.0.2 build 16",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "79c03d2bc4d2c142c0d1f72e71b24f90ff6ab79274c17b1644e3b1bfe60b4d6b",
+  "sha256": "ea9c8ef09b41701f1be2893123eba13eb7ea163c573de8e3c52f19ca245b548a",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
