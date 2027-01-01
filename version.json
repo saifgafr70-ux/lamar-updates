@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "5.0.0",
-  "changelog": "• feat: add local Iraqi Arabic command router",
+  "versionCode": 14,
+  "versionName": "6.0.0",
+  "changelog": "• fix: keep Gemini isolated from local phone control",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "6a084d1adba5b114db5f68df8ea6c1fbaf6d149e7331eb8384b6cb3440eb102d",
+  "sha256": "6b90503af43225442c8f3a568195d1b854a11a4c11131338271526b6e9f9441e",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
