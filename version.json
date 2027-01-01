@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "6.0.2",
-  "changelog": "• release: prepare Lamar 6.0.2 build 16",
+  "versionCode": 17,
+  "versionName": "6.1.0",
+  "changelog": "• Fix sherpa OfflineRecognizer feature config builder call",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "ea9c8ef09b41701f1be2893123eba13eb7ea163c573de8e3c52f19ca245b548a",
+  "sha256": "bbaf225931194ca2eb921cb1a8fe0d573eb5a0f1868b1f3dbb7acd0e5832455a",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
