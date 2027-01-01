@@ -1,9 +1,9 @@
 {
   "versionCode": 13,
   "versionName": "5.0.0",
-  "changelog": "• feat: add on-device offline speech input for Lamar 6.0",
+  "changelog": "• feat: add local Iraqi Arabic command router",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "5fe016e8cf79120f237002f09f458cb1e8efe6aba04d039286e409ec50061a73",
+  "sha256": "6a084d1adba5b114db5f68df8ea6c1fbaf6d149e7331eb8384b6cb3440eb102d",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
