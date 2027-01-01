@@ -1,9 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "6.0.0",
-  "changelog": "• release: prepare Lamar 6.0.0 build 14",
+  "versionCode": 13,
+  "versionName": "5.0.0",
+  "changelog": "• feat: add on-device offline speech input for Lamar 6.0",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "b6dbd7e599a402b4c3f19077194d3a6544e5669f2903b14eef17982364387a24",
+  "sha256": "5fe016e8cf79120f237002f09f458cb1e8efe6aba04d039286e409ec50061a73",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
