@@ -1,9 +1,9 @@
 {
   "versionCode": 11,
   "versionName": "4.2.1",
-  "changelog": "• feat: add fast batched phone control and release 4.2.1",
+  "changelog": "• feat: harden phone control runtime and release 4.2.2",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "45b873f0507a8fb06abd20879bdcd0aa1f864d73e011cd435caa482d010e779f",
+  "sha256": "425e9106a58d816290d00e3a575cb7fc31805ec1f12b17d7f2079fa6c1499953",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-01"
 }
