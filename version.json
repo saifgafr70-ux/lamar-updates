@@ -1,9 +1,9 @@
 {
-  "versionCode": 18,
-  "versionName": "6.1.1",
-  "changelog": "• Fix Arabic download digest and wake-word callback",
+  "versionCode": 19,
+  "versionName": "6.1.2",
+  "changelog": "• Document Arabic model integrity verification fix",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "8d24ba94485a1a29be91b72a472ef9aa723cdbce7639b5639ef09a3f8d47f7a7",
+  "sha256": "cc198966f0a4cc7abda5af5de689d7effb06b92f336da83ab13d79a814b63c52",
   "minSupportedVersionCode": 7,
-  "releaseDate": "2027-01-01"
+  "releaseDate": "2027-01-02"
 }
