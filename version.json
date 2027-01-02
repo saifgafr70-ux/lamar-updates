@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "6.1.4",
-  "changelog": "• fix: restore local Arabic voice, mic meter and character speech bubble (6.1.4 build 21)",
+  "versionCode": 22,
+  "versionName": "6.1.5",
+  "changelog": "• chore: bump Lamar to 6.1.5 build 22",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "d63b5c07127dec0fa37a3174a19ff9b0f6eb06e55390afb8c2f4c91fdc58cfed",
+  "sha256": "db817f5a87db45b8e8b014cb26139cf602c0636a7b11b4d70d5ec995e409bb7f",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-02"
 }
