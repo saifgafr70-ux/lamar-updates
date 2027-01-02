@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "6.1.2",
-  "changelog": "• Document Arabic model integrity verification fix",
+  "versionCode": 20,
+  "versionName": "6.1.3",
+  "changelog": "• docs: record sherpa JNI packaging fix",
   "apkUrl": "https://raw.githubusercontent.com/saifgafr70-ux/lamar-updates/main/releases/LamarAssistant-debug.apk",
-  "sha256": "cc198966f0a4cc7abda5af5de689d7effb06b92f336da83ab13d79a814b63c52",
+  "sha256": "bd3729741c4166d6edb4801d72c63b88ecbe078b404ce3228ef162a455c66550",
   "minSupportedVersionCode": 7,
   "releaseDate": "2027-01-02"
 }
